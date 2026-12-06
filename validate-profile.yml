@@ -1,0 +1,37 @@
+name: Validate profile files
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Verify profile README exists
+        run: test -s README.md
+
+      - name: Verify 3D workflow exists
+        run: test -s .github/workflows/profile-3d.yml
+
+      - name: Check expected profile sections
+        run: |
+          grep -q "## Profile" README.md
+          grep -q "## Selected projects" README.md
+          grep -q "## 3D contribution profile" README.md
+          echo "Profile README checks passed."
