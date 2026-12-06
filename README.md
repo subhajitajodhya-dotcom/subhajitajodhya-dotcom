@@ -1,112 +1,114 @@
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:102A43,50:1F5A85,100:2A9D8F&height=8" width="100%" alt="Blue teal accent"/>
 
-\<div align="center">
+# Subhajit Dey
 
-### ☁️ Building the Cloud. Automating the Future.
+### AWS CLOUD ENGINEERING · DEVOPS · SERVERLESS AUTOMATION
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=AWS+Cloud+Engineering+%E2%98%81%EF%B8%8F;DevOps+%26+Infrastructure+Automation+%F0%9F%9A%80;Terraform+%7C+Docker+%7C+CI%2FCD;Serverless+%26+Cloud+Security+%F0%9F%94%90;Learning.+Building.+Automating.+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2500\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=AWS+Cloud+Engineering+%E2%98%81%EF%B8%8F;DevOps+%26+Infrastructure+Automation+%F0%9F%9A%80;Terraform+%7C+Docker+%7C+CI%2FCD;Serverless+%26+Cloud+Security+%F0%9F%94%90;Learning.+Building.+Automating.+Improving)." alt="Animated typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=3200&pause=1100&color=8FC7E8&center=true&vCenter=true&width=760&lines=Building+reliable+AWS+infrastructure;Automating+cloud+operations+with+Terraform;Learning+containerization+and+CI%2FCD;Exploring+secure+event-driven+architectures" alt="Animated cloud engineering introduction"/>
 
-\<a href="[https://linkedin.com/in/subhajit-dey-33a24b2b9](https://linkedin.com/in/subhajit-dey-33a24b2b9)"> \<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/subhajitajodhya-dotcom](https://github.com/subhajitajodhya-dotcom)"> \<img src="[https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://linkedin.com/in/subhajit-dey-33a24b2b9"><img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-2867B2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/subhajitajodhya-dotcom"><img src="https://img.shields.io/badge/GitHub-Repositories-29465B?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 
-\<img src="[https://komarev.com/ghpvc/?username=subhajitajodhya-dotcom&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge](https://komarev.com/ghpvc/?username=subhajitajodhya-dotcom\&label=PROFILE+VIEWS\&color=7C3AED\&style=for-the-badge)" alt="Profile views"/>
+<br/><br/>
 
-\</div>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:142D4E,100:245B78&height=110&section=header&text=CLOUD%20%7C%20AUTOMATION%20%7C%20RELIABILITY&fontSize=19&fontColor=EAF4FA&animation=fadeIn" width="100%" alt="Cloud automation reliability banner"/>
 
----
-
-## 🌌 ABOUT ME
-
-```yaml
-name: Subhajit Dey
-role: Aspiring AWS Cloud Engineer
-focus:
-  - Cloud Infrastructure
-  - DevOps & Automation
-  - Serverless Architecture
-  - Cloud Security
-  - Cost Optimization
-
-currently_learning:
-  - AWS
-  - Terraform
-  - Docker
-  - Linux
-  - CI/CD
-  - Python
-
-mission: Build reliable, secure and scalable cloud solutions.
-```
-
-## ⚡ MY TECHNOLOGY UNIVERSE
-
-\<div align="center">
-
-### ☁️ CLOUD & INFRASTRUCTURE
-
-\<img src="[https://skillicons.dev/icons?i=aws,terraform&theme=dark](https://skillicons.dev/icons?i=aws,terraform\&theme=dark)" />
-
-### 🚀 DEVOPS & AUTOMATION
-
-\<img src="[https://skillicons.dev/icons?i=docker,linux,git,github,githubactions&theme=dark](https://skillicons.dev/icons?i=docker,linux,git,github,githubactions\&theme=dark)" />
-
-### 💻 PROGRAMMING
-
-\<img src="[https://skillicons.dev/icons?i=python,nodejs,bash&theme=dark](https://skillicons.dev/icons?i=python,nodejs,bash\&theme=dark)" />
-
-### 📊 MONITORING
-
-\<img src="[https://skillicons.dev/icons?i=prometheus,grafana&theme=dark](https://skillicons.dev/icons?i=prometheus,grafana\&theme=dark)" />
-
-\</div>
-
-## 🛰️ MY CLOUD PROJECTS
-
-| Project                                                                                              | Focus                                             | Progress    |
-| ---------------------------------------------------------------------------------------------------- | ------------------------------------------------- | ----------- |
-| [Cloud Cost Optimization AWS](https://github.com/subhajitajodhya-dotcom/cloud-cost-optimization-aws) | AWS infrastructure, cost reporting and monitoring | Improving   |
-| [CloudGuard AWS](https://github.com/subhajitajodhya-dotcom/cloudguard-aws)                           | AWS security automation                           | In progress |
-| ResilientOps                                                                                         | ECS, Docker, Terraform and CI/CD                  | Building    |
-| Serverless Automation                                                                                | Lambda, S3, SQS and EventBridge                   | Planned     |
-| Kubernetes GitOps                                                                                    | Kubernetes, Helm and Argo CD                      | Planned     |
-
-*Project status reflects actual implementation progress. Planned features are not presented as completed work.*
-
-## 🧊 3D CONTRIBUTION GRAPH
-
-\<div align="center">
-
-\<img src="./profile-3d-contrib/profile-night-rainbow\.svg" width="100%" alt="3D GitHub contribution graph"/>
-
-\</div>
-
-## 📊 GITHUB PERFORMANCE
-
-\<div align="center">
-
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=subhajitajodhya-dotcom&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=7C3AED&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=subhajitajodhya-dotcom\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=7C3AED\&text_color=FFFFFF)" />
-
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=subhajitajodhya-dotcom&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=subhajitajodhya-dotcom\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&text_color=FFFFFF)" />
-
-\<img width="90%" src="[https://streak-stats.demolab.com?user=subhajitajodhya-dotcom&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=38BDF8&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=subhajitajodhya-dotcom\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=7C3AED\&fire=38BDF8\&currStreakLabel=38BDF8)" />
-
-\</div>
-
-## 🎯 CAREER TARGET
-
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/AWS-Cloud%20Engineer-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Cloud%20Engineer-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/DevOps-Engineer-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/DevOps-Engineer-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Cloud-Operations-7C3AED?style=for-the-badge&logo=icloud&logoColor=white](https://img.shields.io/badge/Cloud-Operations-7C3AED?style=for-the-badge\&logo=icloud\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Serverless-Automation-06B6D4?style=for-the-badge&logo=awslambda&logoColor=white](https://img.shields.io/badge/Serverless-Automation-06B6D4?style=for-the-badge\&logo=awslambda\&logoColor=white)"/>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+## Profile
 
-### 🌠 BUILD • AUTOMATE • SECURE • SCALE
+Computer Science graduate focused on developing practical skills in **AWS cloud infrastructure, DevOps practices, serverless automation, security, and cost optimization**.
 
-*Turning cloud knowledge into practical engineering skills.*
+I learn by building, testing, documenting, and improving hands-on projects. My current focus is strengthening the fundamentals required to operate and automate reliable cloud environments.
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:020617&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:7C3AED,100:020617\&height=120\&section=footer)" />
+- **Cloud:** AWS core services and cloud architecture fundamentals
+- **Infrastructure as Code:** Terraform
+- **Containers:** Docker
+- **Automation:** Python, Bash, GitHub Actions
+- **Operations:** Linux, monitoring, troubleshooting, and cost awareness
+- **Career direction:** AWS Cloud Engineer / Cloud Operations / Junior DevOps
 
-\</div>
+## Technology areas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=aws,terraform,docker,linux,git,github,githubactions,python,bash,nodejs&theme=dark" alt="Technology icons"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/AWS-Cloud%20Infrastructure-29465B?style=flat-square&logo=amazonaws&logoColor=FFB84D"/>
+<img src="https://img.shields.io/badge/Terraform-Infrastructure%20as%20Code-29465B?style=flat-square&logo=terraform&logoColor=9B8CE8"/>
+<img src="https://img.shields.io/badge/Docker-Containers-29465B?style=flat-square&logo=docker&logoColor=6CB6E8"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-29465B?style=flat-square&logo=githubactions&logoColor=8FC7E8"/>
+
+</div>
+
+## Selected projects
+
+> Project status is stated transparently. A repository link does not imply that every planned feature is implemented or deployed.
+
+| Project | Engineering focus | Status |
+|---|---|---|
+| [AWS Cloud Cost Optimization](https://github.com/subhajitajodhya-dotcom/cloud-cost-optimization-aws) | Cost visibility, resource reporting, infrastructure and monitoring | Existing project — improving and validating |
+| [CloudGuard AWS](https://github.com/subhajitajodhya-dotcom/cloudguard-aws) | AWS security posture checks and cloud security automation | In progress |
+| ResilientOps | Container deployment, infrastructure as code, CI/CD and operations on AWS | Building |
+| Serverless Automation System | Event-driven processing with Lambda, S3, SQS and EventBridge | Planned |
+| Kubernetes GitOps Platform | Kubernetes deployment workflows and observability | Planned |
+
+### What I aim to demonstrate
+
+- Infrastructure provisioned and changed through version-controlled code
+- Secure IAM and network configuration
+- Repeatable container builds and deployments
+- CI/CD workflows with clear validation steps
+- Monitoring, logs, failure investigation, and recovery
+- Cost-aware resource provisioning and cleanup
+- Architecture diagrams, setup instructions, evidence, and known limitations
+
+## Cloud engineering workflow
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:16324F,100:2A6F77&height=64&section=header&text=PLAN%20%E2%86%92%20PROVISION%20%E2%86%92%20DEPLOY%20%E2%86%92%20MONITOR&fontSize=17&fontColor=F2F7FA" width="100%" alt="Plan, provision, deploy and monitor workflow"/>
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=subhajitajodhya-dotcom&show_icons=true&hide_border=true&bg_color=0D1B2A&title_color=8FC7E8&icon_color=57A6A6&text_color=DCE8F0" alt="GitHub statistics"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhajitajodhya-dotcom&layout=compact&hide_border=true&bg_color=0D1B2A&title_color=8FC7E8&text_color=DCE8F0" alt="Most used languages"/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=subhajitajodhya-dotcom&hide_border=true&background=0D1B2A&ring=57A6A6&fire=E5A84B&currStreakLabel=8FC7E8&sideLabels=DCE8F0&dates=9AAFC0" alt="GitHub contribution streak"/>
+
+</div>
+
+## 3D contribution profile
+
+<div align="center">
+<img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub contribution graph"/>
+</div>
+
+## Career interests
+
+- AWS Cloud Engineer
+- Cloud Support / Cloud Operations Associate
+- Junior DevOps Engineer
+- Cloud Infrastructure Engineer
+- Junior Serverless / Automation Engineer
+
+## Connect
+
+I'm open to learning from cloud and DevOps communities, collaborating on practical infrastructure projects, and connecting with engineers working on AWS and automation.
+
+- LinkedIn: [linkedin.com/in/subhajit-dey-33a24b2b9](https://linkedin.com/in/subhajit-dey-33a24b2b9)
+- GitHub: [github.com/subhajitajodhya-dotcom](https://github.com/subhajitajodhya-dotcom)
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A9D8F,55:1F5A85,100:102A43&height=100&section=footer" width="100%" alt="Blue teal footer"/>
+<sub>Build with care · Automate with purpose · Operate reliably</sub>
+</div>
